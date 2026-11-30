@@ -24,6 +24,12 @@ SIWE authentication is designed for authentication purposes, so wallet operation
 
 ## Usage
 
+### Configure your sign-in domain
+
+In the Magic Dashboard, open **Settings → Allowed Origins & Redirects** and add the website domain your users sign in to. This is required even if general domain allowlist enforcement is off. See [Domain Allowlist](/embedded-wallets/authentication/security/allowlists/domain-allowlist#dashboard-configuration).
+
+The domain and URI in the signed SIWE message must identify the same origin. For example, if the URI is `https://app.example.com/login`, the signed domain must be `app.example.com`. React Native, WebView, and World App integrations also need to sign for an allowed website. They can complete sign-in without sending a referrer header.
+
 ### Installation
 
 <CodeGroup>

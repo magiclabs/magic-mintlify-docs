@@ -5,7 +5,7 @@ description: "Domain Allowlist allows your application to be secure-by-default, 
 
 ## Overview
 
-The Domain Allowlist is a security feature that restricts which domains can make requests to your Magic application. When enabled, Magic will reject all requests from domains that are not explicitly included in your allowlist.
+Use the Domain Allowlist to specify which websites can use your Magic application.
 
 ### Security Benefits
 
@@ -21,14 +21,14 @@ The Domain Allowlist is a security feature that restricts which domains can make
 
 ### How It Works
 
-When a request is made to your Magic application:
+For requests covered by general domain allowlist enforcement:
 
 1. **Domain Check**: Magic verifies the requesting domain against your allowlist
 2. **Allow/Block**: Requests from allowed domains proceed normally; blocked domains receive an error
 3. **User Notification**: Blocked requests show a user-friendly error message explaining the restriction
 
 <Warning>
-**Important**: Once enabled, the Domain Allowlist applies to ALL requests to your Magic application. Make sure to add all legitimate domains before enabling this feature.
+Add every website where users sign in before enabling general enforcement. For [SIWE](/embedded-wallets/authentication/login/siwe) and [Farcaster Login](/embedded-wallets/authentication/login/farcaster), Magic checks the website in the signed message even when general enforcement is off. These flows require at least one configured website domain.
 </Warning>
 
 ## Usage
@@ -106,7 +106,7 @@ For new applications created after December 15, 2023, the Domain Allowlist featu
 
 ### Existing Projects
 
-For applications created before December 15, 2023, the Domain Allowlist feature is **optional but highly recommended**. While not enforced, warning messages will appear in your dashboard if the feature is not enabled.
+For applications created before December 15, 2023, general domain allowlist enforcement is **optional but highly recommended**. Your dashboard displays a warning when enforcement is off. If your application uses SIWE or Farcaster Login, you still need to add your sign-in domains.
 
 <Warning>
 **Security Risk**: Without enabling the Domain Allowlist, your API keys remain vulnerable to unauthorized usage from any domain. We strongly recommend enabling this feature for all applications.

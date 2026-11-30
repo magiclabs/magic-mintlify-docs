@@ -23,6 +23,8 @@ Provide users the ability to log into your app via Farcaster. This login method 
 
 ## Usage
 
+Before starting a QR login, add the domain of the website where users start sign-in to your Magic application's [Domain Allowlist](/embedded-wallets/authentication/security/allowlists/domain-allowlist#dashboard-configuration). Magic checks that website against the allowlist when it verifies the signed Farcaster message.
+
 You can implement Farcaster Login by including the Farcaster extension to your Magic instance. Once you've created a Magic client-side instance with the extension, log users in by calling `magicClient.farcaster.login()`. You can pass a `showUI` parameter boolean indicating whether or not to show a pre-built modal interface displaying the QR code to the user. When `false`, you can implement a custom UI to continue the Farcaster login.
 
 Once logged in, you can retrieve the user's Magic wallet address using [`getInfo`](/embedded-wallets/sdk/client-side/javascript#getinfo) for Web/React Native.
