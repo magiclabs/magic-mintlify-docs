@@ -34,7 +34,7 @@ Your `Secret Key` will be used for all calls to the Core API.
 Core API requires authentication using your Magic secret key for all requests:
 
 <ParamField header="x-magic-secret-key" type="string" required>
-Your Magic secret key for service authentication. Format: `sk_live_XXXXXXXX`
+Your Magic secret key for service authentication. Format: `sk_v2_` followed by 64 hexadecimal characters. Keys created before this format start with `sk_live_` and keep working until you roll them.
 </ParamField>
 
 <Warning>

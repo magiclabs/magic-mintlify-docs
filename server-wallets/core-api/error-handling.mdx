@@ -36,7 +36,7 @@ Core API uses standard HTTP status codes. Error responses have this shape:
 
 **`MISSING_REQUIRED_HEADER`** (HTTP 403)
 - **Cause**: The `x-magic-secret-key` header is missing
-- **Solution**: Include `x-magic-secret-key: sk_live_XXXXXXXX` on every request
+- **Solution**: Include `x-magic-secret-key: sk_v2_XXXXXXXX` on every request
 
 **`INVALID_API_KEY`** (HTTP 403)
 - **Cause**: The secret key is invalid or does not match a known application
