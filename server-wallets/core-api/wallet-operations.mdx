@@ -18,7 +18,7 @@ Creates a new wallet group for organizing wallets.
 ```bash cURL icon="square-terminal"
 curl -X POST 'https://tee.magiclabs.com/v1/api/wallet_group' \
   -H 'Content-Type: application/json' \
-  -H 'x-magic-secret-key: sk_live_XXXXXXXX' \
+  -H 'x-magic-secret-key: sk_v2_XXXXXXXX' \
   -d '{
     "metadata": {
       "resource_id": "customer-resource-id"
@@ -67,7 +67,7 @@ Retrieve all wallet groups for your application.
 
 ```bash cURL icon="square-terminal"
 curl -X GET 'https://tee.magiclabs.com/v1/api/wallet_groups' \
-  -H 'x-magic-secret-key: sk_live_XXXXXXXX'
+  -H 'x-magic-secret-key: sk_v2_XXXXXXXX'
 ```
 
 **Response:**
@@ -102,7 +102,7 @@ Create a new wallet for a user. In v2, the wallet is cryptographically bound to 
 ```bash cURL icon="square-terminal"
 curl -X POST 'https://tee.magiclabs.com/v2/api/wallet' \
   -H 'Content-Type: application/json' \
-  -H 'x-magic-secret-key: sk_live_XXXXXXXX' \
+  -H 'x-magic-secret-key: sk_v2_XXXXXXXX' \
   -d '{
     "auth_jwt": "eyJhbGciOiJSUzI1NiIsImtpZCI6ImFiYzEyMyIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2F1dGgueW91cmFwcC5jb20iLCJzdWIiOiJ1c2VyXzEyMzQ1NiIsImF1ZCI6Imh0dHBzOi8vdGVlLm1hZ2ljbGFicy5jb20iLCJpYXQiOjE3NTE2NzIwMDAsImV4cCI6MTc1MTY3MjMwMH0.SIGNATURE",
     "network": "mainnet",

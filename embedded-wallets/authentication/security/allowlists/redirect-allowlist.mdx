@@ -140,12 +140,12 @@ To use the programmatic API, you'll need your **Secret Key**:
 <CodeGroup>
 ```bash List Redirects icon="list"
 curl -X GET 'https://api.dashboard.magic.link/v1/admin/access_whitelist' \
--H 'X-Magic-Secret-Key: sk_live_XXXXXXXX'
+-H 'X-Magic-Secret-Key: sk_v2_XXXXXXXX'
 ```
 
 ```bash Add Redirects icon="plus"
 curl -X POST 'https://api.dashboard.magic.link/v1/admin/access_whitelist' \
--H 'X-Magic-Secret-Key: sk_live_XXXXXXXX' \
+-H 'X-Magic-Secret-Key: sk_v2_XXXXXXXX' \
 -H 'Content-Type: application/json' \
 -d '[
     {
@@ -157,7 +157,7 @@ curl -X POST 'https://api.dashboard.magic.link/v1/admin/access_whitelist' \
 
 ```bash Remove Redirects icon="minus"
 curl -X DELETE 'https://api.dashboard.magic.link/v1/admin/access_whitelist' \
--H 'X-Magic-Secret-Key: sk_live_XXXXXXXX' \
+-H 'X-Magic-Secret-Key: sk_v2_XXXXXXXX' \
 -H 'Content-Type: application/json' \
 -d '{
     "access_type": "redirect_url",
