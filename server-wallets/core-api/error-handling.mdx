@@ -40,7 +40,7 @@ Core API uses standard HTTP status codes. Error responses have this shape:
 
 **`INVALID_API_KEY`** (HTTP 403)
 - **Cause**: The secret key is invalid or does not match a known application
-- **Solution**: Verify your secret key in the Magic Dashboard
+- **Solution**: Check that you're sending your app's current secret key; after a roll, the previous key stops working within 24 hours. The Magic Dashboard shows a key only once, so if you no longer have it, a team owner can roll it from the app's **API Keys** section
 
 #### 404 Not Found
 
